@@ -1,35 +1,39 @@
 class Mailersend < Formula
   desc "Command-line interface for the MailerSend API"
   homepage "https://github.com/mailersend/mailersend-cli"
-  version "3.0.0"
+  version "3.1.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.0.0/mailersend-aarch64-apple-darwin.tar.gz"
-      sha256 "84d5b9e40405340586a51c2dc922cd599237e2b1701c5fbcf410da37e039fa54"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.1.0/mailersend-aarch64-apple-darwin.tar.gz"
+      sha256 "a95cdd736a8510eabe5afc839b24125e4f7e4c2635f34b4bae9fe4e9d138b514"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.0.0/mailersend-x86_64-apple-darwin.tar.gz"
-      sha256 "c965ece94e2ea9a50ce718bebe0b83b2cadfdc0ebe8b17468c23c143786dc314"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.1.0/mailersend-x86_64-apple-darwin.tar.gz"
+      sha256 "aa39f01fb7dd0e926984bd7041f2b5981dcf80841706de0de5b712f2e9b9779d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.0.0/mailersend-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f85df6e05fc022cff5870a7cf273709d7d44c9abe7337226fea351945c7d419d"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.1.0/mailersend-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "80e1aff795726b8d14f352af6a364ae8a969c5c74cbb6568970ef2176aef9183"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.0.0/mailersend-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "88ca07085b1ddd18722a9c2984df48ffa8ce3229b98791da702cd742c1c57ae2"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.1.0/mailersend-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9cf0fa9353c914dadc96b93aea692b27cc170257e010fe39bcfff09c911a4a55"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-pc-windows-gnu":     {},
-    "x86_64-unknown-linux-gnu":  {},
+    "aarch64-apple-darwin":               {},
+    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-unknown-linux-musl-dynamic": {},
+    "aarch64-unknown-linux-musl-static":  {},
+    "x86_64-apple-darwin":                {},
+    "x86_64-pc-windows-gnu":              {},
+    "x86_64-unknown-linux-gnu":           {},
+    "x86_64-unknown-linux-musl-dynamic":  {},
+    "x86_64-unknown-linux-musl-static":   {},
   }.freeze
 
   def target_triple

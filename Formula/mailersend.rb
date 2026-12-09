@@ -1,25 +1,25 @@
 class Mailersend < Formula
   desc "Command-line interface for the MailerSend API"
   homepage "https://github.com/mailersend/mailersend-cli"
-  version "3.4.0"
+  version "3.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.4.0/mailersend-aarch64-apple-darwin.tar.gz"
-      sha256 "b3e2ab461e36465ce5d1aaa59b5b55adb86ccae9b3142461861148d1d343f15a"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.5.0/mailersend-aarch64-apple-darwin.tar.gz"
+      sha256 "486fdab9fe3ce867e73d4f68a21457c7209216ea5a8d06dab1b6e819d52ec5d3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.4.0/mailersend-x86_64-apple-darwin.tar.gz"
-      sha256 "4812a580c5257967299027914ba00346b71ae7598ae09da72823da6d2684eb16"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.5.0/mailersend-x86_64-apple-darwin.tar.gz"
+      sha256 "43cc3f62e31a381205d171e47ca37d95f434accf998407912928f04cec57c84c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.4.0/mailersend-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "742d779a4bc3f26d9f48844652330c4cd7c6f827c8f51ec739817ab4b39456cb"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.5.0/mailersend-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e018da1fbe5622a79ae98f453bc981f0a62f4b30608c9112a25f0883c8e72066"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.4.0/mailersend-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ea1b9598134b069ecc6c969be8014efb1aafede7a5b70b0ca1a824e8a22b6533"
+      url "https://github.com/mailersend/mailersend-cli/releases/download/v3.5.0/mailersend-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "59b9cfbbfa23f20d47506c688b0c2a85e32dbe89c34bf39f750356e278116c2c"
     end
   end
   license "MIT"
